@@ -1,0 +1,15 @@
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\bin\Debug\net10.0\TinyTales.Modules.Identity.deps.json
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\bin\Debug\net10.0\TinyTales.Modules.Identity.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\bin\Debug\net10.0\TinyTales.Modules.Identity.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\bin\Debug\net10.0\TinyTales.Shared.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\bin\Debug\net10.0\TinyTales.Shared.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTales.Modules.Identity.csproj.AssemblyReference.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTales.Modules.Identity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTales.Modules.Identity.AssemblyInfoInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTales.Modules.Identity.AssemblyInfo.cs
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTales.Modules.Identity.csproj.CoreCompileInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTale.A2CEED65.Up2Date
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTales.Modules.Identity.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\refint\TinyTales.Modules.Identity.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\TinyTales.Modules.Identity.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Identity\TinyTales.Modules.Identity\obj\Debug\net10.0\ref\TinyTales.Modules.Identity.dll

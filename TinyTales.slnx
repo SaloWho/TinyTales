@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TinyTales.Shared/TinyTales.Shared.csproj" />
+    <Project Path="src/TinyTales.Web/TinyTales.Web.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Games/">
+    <Project Path="src/Modules/Games/TinyTales.Modules.Games/TinyTales.Modules.Games.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/TinyTales.Modules.Identity/TinyTales.Modules.Identity.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Learning/">
+    <Project Path="src/Modules/Learning/TinyTales.Modules.Learning/TinyTales.Modules.Learning.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Stories/">
+    <Project Path="src/Modules/Stories/TinyTales.Modules.Stories/TinyTales.Modules.Stories.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/UserProgress/">
+    <Project Path="src/Modules/UserProgress/TinyTales.Modules.UserProgress/TinyTales.Modules.UserProgress.csproj" />
+  </Folder>
+</Solution>

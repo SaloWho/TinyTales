@@ -1,0 +1,15 @@
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\bin\Debug\net10.0\TinyTales.Modules.Learning.deps.json
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\bin\Debug\net10.0\TinyTales.Modules.Learning.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\bin\Debug\net10.0\TinyTales.Modules.Learning.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\bin\Debug\net10.0\TinyTales.Shared.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\bin\Debug\net10.0\TinyTales.Shared.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTales.Modules.Learning.csproj.AssemblyReference.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTales.Modules.Learning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTales.Modules.Learning.AssemblyInfoInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTales.Modules.Learning.AssemblyInfo.cs
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTales.Modules.Learning.csproj.CoreCompileInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTale.F4E382D0.Up2Date
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTales.Modules.Learning.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\refint\TinyTales.Modules.Learning.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\TinyTales.Modules.Learning.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Learning\TinyTales.Modules.Learning\obj\Debug\net10.0\ref\TinyTales.Modules.Learning.dll

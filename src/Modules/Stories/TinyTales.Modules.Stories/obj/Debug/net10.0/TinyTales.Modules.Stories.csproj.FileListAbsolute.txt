@@ -1,0 +1,15 @@
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\bin\Debug\net10.0\TinyTales.Modules.Stories.deps.json
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\bin\Debug\net10.0\TinyTales.Modules.Stories.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\bin\Debug\net10.0\TinyTales.Modules.Stories.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\bin\Debug\net10.0\TinyTales.Shared.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\bin\Debug\net10.0\TinyTales.Shared.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTales.Modules.Stories.csproj.AssemblyReference.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTales.Modules.Stories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTales.Modules.Stories.AssemblyInfoInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTales.Modules.Stories.AssemblyInfo.cs
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTales.Modules.Stories.csproj.CoreCompileInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTale.EC3ABE53.Up2Date
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTales.Modules.Stories.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\refint\TinyTales.Modules.Stories.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\TinyTales.Modules.Stories.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Stories\TinyTales.Modules.Stories\obj\Debug\net10.0\ref\TinyTales.Modules.Stories.dll

@@ -1,0 +1,15 @@
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\bin\Debug\net10.0\TinyTales.Modules.Games.deps.json
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\bin\Debug\net10.0\TinyTales.Modules.Games.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\bin\Debug\net10.0\TinyTales.Modules.Games.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\bin\Debug\net10.0\TinyTales.Shared.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\bin\Debug\net10.0\TinyTales.Shared.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTales.Modules.Games.csproj.AssemblyReference.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTales.Modules.Games.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTales.Modules.Games.AssemblyInfoInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTales.Modules.Games.AssemblyInfo.cs
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTales.Modules.Games.csproj.CoreCompileInputs.cache
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTale.D4968DAA.Up2Date
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTales.Modules.Games.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\refint\TinyTales.Modules.Games.dll
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\TinyTales.Modules.Games.pdb
+C:\Users\saloo\Projects\Learning\TinyTales\src\Modules\Games\TinyTales.Modules.Games\obj\Debug\net10.0\ref\TinyTales.Modules.Games.dll
